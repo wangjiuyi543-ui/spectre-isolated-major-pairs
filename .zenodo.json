@@ -1,0 +1,19 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "普通 Spectre 超砖中孤立双大星的斐波那契计数",
+  "creators": [
+    {"name": "王, 久一"}
+  ],
+  "description": "<p>Fibonacci counts of isolated pairs of major star triples in ordinary Spectre supertiles.</p><p>For every level n ≥ 3 of the ordinary finite Spectre supertile, the number of two-star connected components consisting entirely of major stars is F(3n − 5). Two complete star triples are adjacent when they share a whole unit boundary edge. This is the count N_GC(n) in Table 2 of Boris K. Horvat's experimental tables. The Chinese-language preprint and Lean 4.12.0 sources give a proof with the disjointness of tile interiors in the published geometric construction as an explicit input. A clean build checked all 54 supplied Lean modules.</p><p>王久一 selected the research question and verification goals. Codex assisted with the argument, code, computation, verification and manuscript preparation. This is an unrefereed research preprint.</p><p>The manuscript is licensed under CC BY 4.0. Original software is licensed under MIT. Bundled third-party software retains its own notices and licenses as detailed in RIGHTS.md.</p>",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Spectre tiling", "isolated pairs of major star triples", "Fibonacci numbers",
+    "finite supertiles", "N_GC", "A033887", "Lean 4", "formal verification"
+  ],
+  "references": [
+    "Boris K. Horvat. Star triples in the Spectre tiling: tables. Table 2, p. 4. https://oeis.org/A400812/a400812_2.pdf",
+    "David Smith, Joseph Samuel Myers, Craig S. Kaplan and Chaim Goodman-Strauss. A chiral aperiodic monotile. Combinatorial Theory 4(2), 2024. https://arxiv.org/abs/2305.17743"
+  ]
+}

@@ -1,0 +1,20 @@
+cff-version: "1.2.0"
+message: "Please cite this preprint when using its result or proof files."
+type: software
+title: "普通 Spectre 超砖中孤立双大星的斐波那契计数"
+authors:
+  - family-names: "王"
+    given-names: "久一"
+version: "1.0.0"
+repository-code: "https://github.com/wangjiuyi543-ui/spectre-isolated-major-pairs"
+preferred-citation:
+  type: report
+  status: preprint
+  title: "普通 Spectre 超砖中孤立双大星的斐波那契计数"
+  authors:
+    - family-names: "王"
+      given-names: "久一"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/wangjiuyi543-ui/spectre-isolated-major-pairs"
+  notes: "Research preprint with accompanying Lean 4.12.0 proof files."

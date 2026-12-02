@@ -1,0 +1,192 @@
+Release ZIP SHA-256: 516d17311679b9f29da285afbe05737cda7aeea4dddd27b89567b5d3a05177aa
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+[1/54] FiniteCoordinateCensus
+'SpectreExact.ordinary_zero' depends on axioms: [propext, Quot.sound]
+'SpectreExact.ordinary_one' depends on axioms: [propext, Quot.sound]
+'SpectreExact.ordinary_three' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'SpectreExact.mystic_three' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'SpectreExact.ordinary_four' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'SpectreExact.mystic_four' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+[2/54] Handedness
+Handedness.lean:176:13: warning: unused variable `rs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SpectreExact.patch_uniform_handedness' depends on axioms: [propext, Quot.sound]
+[3/54] PortGeometry
+'SpectreStarWindow.isolated_iff_window' does not depend on any axioms
+'SpectreStarWindow.PortGeometry.cyclic_iff_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectreStarWindow.PortGeometry.portTriangle_iff_orderedFits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectreStarWindow.PortGeometry.bond_iff_tile_contact' depends on axioms: [propext, Quot.sound]
+[4/54] SpectreCertificate
+'Spectre.certificate_level' depends on axioms: [propext, Quot.sound]
+'Spectre.addressed_templates_level' depends on axioms: [propext, Quot.sound]
+'Spectre.occurrences_nodup' depends on axioms: [propext, Quot.sound]
+'Spectre.occurrence_eq_of_common_tile' depends on axioms: [propext, Quot.sound]
+'Spectre.occurrence_tiles_reachable' depends on axioms: [propext, Quot.sound]
+'Spectre.certificate_eq_boundary' depends on axioms: [propext, Quot.sound]
+[5/54] SpectreGeometryClosure
+'SpectreGeometryClosure.all_transitions' does not depend on any axioms
+'SpectreGeometryClosure.all_and_only_archived' depends on axioms: [propext, Quot.sound]
+[6/54] CellRealization
+'SpectreStarWindow.PortGeometry.faithful_of_cell_realization' depends on axioms: [propext, Quot.sound]
+[7/54] SpectreEnclosedFaithfulness
+'SpectreEnclosedFaithfulness.faithful_of_enclosed' does not depend on any axioms
+[8/54] SpectreGlobal
+[9/54] SpectrePoseAction
+'SpectrePoseAction.place_compose' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'SpectrePoseAction.compose_assoc' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[10/54] SpectreSeamRecurrence
+'SpectreSeamRecurrence.orbit_cycle' depends on axioms: [propext, Quot.sound]
+'SpectreSeamRecurrence.every_seam_residual' depends on axioms: [propext, Quot.sound]
+'SpectreSeamRecurrence.all_kaplan_updates' depends on axioms: [propext, Quot.sound]
+[11/54] SpectreGlobalInduction
+SpectreGlobalInduction.lean:179:17: warning: unused variable `h`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[12/54] SpectreGlobalRows
+[13/54] SpectreInteriorPoints
+'SpectreInteriorPoints.prototype_interior' depends on axioms: [propext, Lean.ofReduceBool]
+'SpectreInteriorPoints.all_markers_inside' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'SpectreInteriorPoints.samples_of_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'SpectreInteriorPoints.one_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+[14/54] SpectreSeamPoses
+'SpectreSeamPoses.every_pose_equation' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[15/54] SpectreWorldArray
+[16/54] SpectreGlobalAggregation
+[17/54] SpectreHexFrames
+[18/54] SpectrePhysicalAudit
+SpectrePhysicalAudit.lean:512:47: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'SpectrePhysicalAudit.physical_signatures' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'SpectrePhysicalAudit.each_tile' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+[19/54] SpectreSeamAngles
+[20/54] SpectreSeamFrames
+'SpectreSeamPoses.child_frame_agrees' depends on axioms: [propext, Quot.sound]
+[21/54] SpectreDiagramAudit
+'SpectreDiagramAudit.decode_hex' does not depend on any axioms
+'SpectreDiagramAudit.decode_physical' does not depend on any axioms
+[22/54] SpectreFlatScan
+[23/54] SpectreGeometryCount
+'SpectreGeometryCount.scanned_fibonacci' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+[24/54] SpectreHexAddress
+'SpectreHexAddress.every_world_link' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[25/54] SpectreInteriorCollar
+'SpectreInteriorCollar.seed_embedded' does not depend on any axioms
+'SpectreInteriorCollar.reachable_physically_paired' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'SpectreInteriorCollar.live_child_exists' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[26/54] SpectreMeshGeometry
+'SpectreStarWindow.PortGeometry.faithful_of_cell_realization' depends on axioms: [propext, Quot.sound]
+'SpectrePhysicalAudit.starAt_triangle_iff' depends on axioms: [propext, Quot.sound]
+'SpectrePhysicalAudit.meshLinks_functional' does not depend on any axioms
+'SpectrePhysicalAudit.starAt_geometric_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrePhysicalAudit.starAt_realized_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+[27/54] SpectreProbeTransport
+'SpectrePhysicalAudit.tilePortAt_ext' depends on axioms: [propext, Quot.sound]
+'SpectrePhysicalAudit.starAt_ext' depends on axioms: [propext, Quot.sound]
+'SpectrePhysicalAudit.neighbors_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrePhysicalAudit.full_patch_probe_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+[28/54] SpectreSeamSegments
+'SpectreSeamSegments.all_physical_entries' does not depend on any axioms
+'SpectreSeamSegments.every_hex_seam_has_exact_unit_endpoints' depends on axioms: [propext,
+ Lean.ofReduceBool,
+ Quot.sound]
+[29/54] AnchoredStar
+'SpectrePhysicalAudit.starAt_from_any_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+[30/54] SpectreAmbient
+'SpectreAmbient.transport_at_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+[31/54] SpectreIsolation
+[32/54] SpectrePairSets
+[33/54] EncodedStar
+'SpectrePhysicalAudit.starAt_iff_encoded_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrePhysicalAudit.bond_iff_link' depends on axioms: [propext, Quot.sound]
+[34/54] SpectreEndpoint
+'SpectreEndpoint.endpoint' depends on axioms: [propext, Quot.sound]
+[35/54] SpectreInteriorGlobal
+SpectreInteriorGlobal.lean:139:29: warning: unused variable `bound`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SpectreInteriorGlobal.whole_address' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[36/54] SpectreLocalPairs
+[37/54] SpectreRealEdges
+'SpectreRealEdges.linked_segments' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[38/54] SpectreActualCollar
+SpectreActualCollar.lean:187:12: warning: unused variable `hj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SpectreActualCollar.enclosed_all' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[39/54] SpectreEuclidean
+'SpectreEuclidean.shared_tile_forces_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectreEuclidean.geometry_iff_isolatedAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+[40/54] SpectreRepresentative
+'SpectreRepresentative.global_tile_resolved' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'SpectreRepresentative.physical_flat_count' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[41/54] SpectreWholePairs
+'SpectreWholePairs.whole_mesh_theorem' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[42/54] SpectreCSeams
+'SpectreCSeams.prototypes_match_seams' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'SpectreCSeams.every_pair_is_a_surviving_prototype' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[43/54] SpectreEuclideanCount
+'SpectreEuclidean.unordered_pair_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectreEuclidean.isolated_geometric_count_of_ports' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'SpectreEuclidean.isolated_geometric_count' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[44/54] SpectreCornerAudit
+'SpectreEuclidean.all_convex_120_orbits' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[45/54] SpectreKaplan
+'SpectreKaplan.exact_Kaplan_rows' depends on axioms: [propext, Quot.sound]
+'SpectreKaplan.uniform' depends on axioms: [propext, Quot.sound]
+'SpectreKaplan.legal_child' does not depend on any axioms
+'SpectreKaplan.same_placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectreKaplan.isolated_count_from_edges' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[46/54] SpectreAngleClosure
+'SpectreEuclidean.polygon_directions' does not depend on any axioms
+'SpectreEuclidean.extendible_corners' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'SpectreEuclidean.all_extendible_orbits' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[47/54] SpectreEndpointGeometry
+'SpectreEndpointGeometry.geom_of_segments' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[48/54] SpectreKaplanIds
+'SpectreKaplan.row_count_iff_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectreKaplan.present_has_exact_pose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectreKaplan.absent_has_no_pose' depends on axioms: [propext, Classical.choice, Quot.sound]
+[49/54] SpectreKaplanCollar
+'SpectreKaplan.collar_congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectreKaplan.collar_opposed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+[50/54] SpectreKaplanPath
+'SpectreKaplanPath.coordinate_by_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+[51/54] SpectreAddressCoordinates
+'SpectreAddressCoordinates.coordinate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+[52/54] SpectreResult
+'SpectreResult.enclosed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'SpectreResult.from_geometric_inputs' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'SpectreResult.canonical_count' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[53/54] SpectreDirectedEdges
+'SpectreDirectedEdges.geom_of_linked_segments' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'SpectreDirectedEdges.forward_of_typed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[54/54] SpectreTheorem
+'SpectreTheorem.actual_forward' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'SpectreTheorem.isolated_double_major_stars' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'SpectreTheorem.fibonacci_count' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+PASS: 54 modules built from source.
+Verifier exit code: 0
