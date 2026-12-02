@@ -16,5 +16,6 @@ preferred-citation:
       given-names: "久一"
   year: 2026
   version: "1.0.0"
-  url: "https://github.com/wangjiuyi543-ui/spectre-isolated-major-pairs"
+  doi: "10.5281/zenodo.24755942"
+  url: "https://doi.org/10.5281/zenodo.24755942"
   notes: "Research preprint with accompanying Lean 4.12.0 proof files."
